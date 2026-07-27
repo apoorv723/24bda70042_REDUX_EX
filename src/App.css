@@ -1,0 +1,296 @@
+.app-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+.hero-card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #6b7a90;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.hero-card h1 {
+  margin: 0 0 10px;
+  font-size: 2rem;
+  color: #14213d;
+}
+
+.hero-text {
+  margin: 0;
+  color: #44536b;
+  max-width: 700px;
+}
+
+.status-box {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  background: #f4f7ff;
+  border-radius: 12px;
+}
+
+.status-box strong {
+  color: #274060;
+}
+
+.status-box em {
+  color: #b94b4b;
+}
+
+.content-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  color: #14213d;
+}
+
+.helper-text {
+  margin: 0 0 16px;
+  color: #64748b;
+}
+
+.form,
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #213547;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  border: 1px solid #d7e2f0;
+  border-radius: 10px;
+  padding: 12px;
+  background: #f9fbff;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 14px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+}
+
+button:hover {
+  opacity: 0.95;
+}
+
+button.danger {
+  background: #dc2626;
+}
+
+.action-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #e7f0ff;
+  color: #225fae;
+  font-weight: 700;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: #54708b;
+}
+
+.status-line {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.status-line.error {
+  color: #b91c1c;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.post-item {
+  border: 1px solid #e5ecf7;
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.post-item h3 {
+  margin: 0 0 4px;
+}
+
+.post-item p {
+  margin: 0;
+  color: #475569;
+}
+
+.empty {
+  text-align: center;
+  padding: 20px 0;
+  color: #64748b;
+}
+
+.info-panel {
+  margin-top: 24px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.info-panel ul {
+  padding-left: 20px;
+  color: #44536b;
+}
+
+@media (max-width: 900px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Styles to emulate the simple list layout in the screenshots */
+.page-root {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px 48px;
+}
+
+.site-header h1 {
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+.posts-section h2 {
+  font-size: 20px;
+  margin: 18px 0;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+}
+
+.post-list-plain {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.post-card {
+  background: #f6f6f6;
+  border: 1px solid #dcdcdc;
+  padding: 18px;
+}
+
+.post-title {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.post-actions {
+  margin-bottom: 12px;
+}
+
+.delete-btn {
+  background: transparent;
+  border: 1px solid #bdbdbd;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.post-body {
+  color: #333;
+}
+
+.simple-inline {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  align-items: center;
+}
+
+.simple-input {
+  flex: 1 1 auto;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+}
+
+.inline-form {
+  margin-top: 18px;
+}
+
+.platforms-card {
+  margin-top: 24px;
+}
+
+.platform-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.platform-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+  padding: 10px;
+  margin-bottom: 8px;
+}
